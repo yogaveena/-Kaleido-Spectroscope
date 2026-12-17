@@ -135,3 +135,14 @@ The project aims to provide:
 - Smooth gameplay
 
 Recommended: Use an updated modern browser for the best experience.
+📁 Project Structure
+
+The project contains the following main files:
+
+- "index.html" – Main game interface
+- "game.js" – Main game logic
+- "level2.html" – Level 2 interface
+- "level2.js" – Level 2 gameplay logic
+- "style.css" – Game styling
+
+Each file contributes to building the overall gaming experience.
