@@ -67,3 +67,12 @@ The project focuses on:
 📌 Project Status
 
 Currently under development. More exciting updates are planned!
+🏆 Game Objectives
+
+- Explore every available level.
+- Understand the challenges in each stage.
+- Complete level objectives.
+- Discover new gameplay experiences.
+- Progress through the adventure.
+
+The main goal is to complete the journey while enjoying every level!
