@@ -146,3 +146,14 @@ The project contains the following main files:
 - "style.css" – Game styling
 
 Each file contributes to building the overall gaming experience.
+🎮 User Experience
+
+The game is designed with a focus on:
+
+- Simple and clear navigation
+- Engaging level progression
+- Interactive elements
+- Attractive visual presentation
+- Easy-to-understand gameplay
+
+The aim is to make the adventure enjoyable and accessible.
