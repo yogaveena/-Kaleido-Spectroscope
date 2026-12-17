@@ -123,3 +123,15 @@ Testing helps maintain a reliable and enjoyable game.
 - Better gameplay experience
 
 These improvements will be considered during future development.
+🌐 Browser Compatibility
+
+Kaleido Spectroscope is designed as a web-based game.
+
+The project aims to provide:
+
+- Easy browser access
+- Simple navigation
+- Responsive interface
+- Smooth gameplay
+
+Recommended: Use an updated modern browser for the best experience.
