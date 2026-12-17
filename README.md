@@ -113,3 +113,13 @@ The game should be tested regularly to ensure a smooth experience.
 - Verify that level progression works correctly.
 
 Testing helps maintain a reliable and enjoyable game.
+💡 Planned Features
+
+- Additional game levels
+- New gameplay challenges
+- Improved visual effects
+- Smooth level transitions
+- Enhanced user interface
+- Better gameplay experience
+
+These improvements will be considered during future development.
