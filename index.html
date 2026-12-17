@@ -3,71 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>G1044: Kaleido Spectroscope – The First Reflection</title>
+  <title>G1044: Kaleido Spectroscope</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <div id="game-container">
-    <canvas id="gameCanvas" width="1000" height="700"></canvas>
-
-    <!-- Top HUD -->
-    <header id="hud">
-      <div class="hud-left">
-        <div class="level-badge">LEVEL 1</div>
-        <div class="title-group">
-          <h1>G1044: Kaleido Spectroscope</h1>
-          <p class="subtitle">The First Reflection</p>
-        </div>
-      </div>
-
-      <div class="hud-center">
-        <div class="objective-box">
-          <span class="label">OBJECTIVE</span>
-          <span id="objectiveText" class="value">Disperse light &amp; match both elemental locks</span>
-        </div>
-      </div>
-
-      <div class="hud-right">
-        <div class="locks-counter">
-          <span class="label">ELEMENTAL LOCKS</span>
-          <span id="locksCount" class="value">0 / 2</span>
-        </div>
-        <button id="restartBtn" class="btn-restart" title="Restart Level (R)">
-          &#x21BB; Restart
-        </button>
-      </div>
-    </header>
-
-    <!-- Tutorial Bar -->
-    <div id="tutorialBar">
-      <div class="tut-step" id="tut-move"><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</div>
-      <div class="tut-step" id="tut-aim"><kbd>Mouse</kbd> Aim Spectroscope</div>
-      <div class="tut-step" id="tut-disperse"><kbd>SPACE</kbd> Disperse Light</div>
-      <div class="tut-step" id="tut-shard"><kbd>Click</kbd> / <kbd>Scroll</kbd> Rotate Shards</div>
-      <div class="tut-step" id="tut-lock">Match Beams to Locks</div>
-    </div>
-
-    <!-- Win Screen Overlay -->
-    <div id="winOverlay" class="hidden">
-      <div class="win-card">
-        <div class="win-emblem">&#10022;</div>
-        <h2>The First Reflection Complete!</h2>
-        <p>Both elemental locks resonated with the dispersed spectrum, unlocking the rose-window seal.</p>
-        <div class="win-stats">
-          <div class="stat">
-            <span class="stat-label">Level</span>
-            <span class="stat-value">1</span>
-          </div>
-          <div class="stat">
-            <span class="stat-label">Locks Activated</span>
-            <span class="stat-value">2 / 2</span>
-          </div>
-        </div>
-        <button id="playAgainBtn" class="btn-primary">Play Again (R)</button>
+<body class="menu-page">
+  <main class="main-menu" aria-label="Kaleido Spectroscope main menu">
+    <div class="prism-backdrop" aria-hidden="true">
+      <div class="prism prism-ruby"></div>
+      <div class="prism prism-gold"></div>
+      <div class="prism prism-sapphire"></div>
+      <div class="prism prism-violet"></div>
+      <div class="prism-orbit orbit-one"></div>
+      <div class="prism-orbit orbit-two"></div>
+      <div class="menu-particles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
       </div>
     </div>
-  </div>
 
-  <script src="game.js"></script>
+    <section class="menu-panel">
+      <div class="menu-emblem" aria-hidden="true">
+        <span class="menu-emblem-ring"></span>
+        <span class="menu-emblem-core"></span>
+      </div>
+
+      <p class="menu-kicker">G1044 SPECTRAL ARCHIVE</p>
+      <h1>Kaleido <span>Spectroscope</span></h1>
+      <p class="menu-description">Restore the fractured rose-window network and stabilize the Kaleido Core.</p>
+
+      <a class="menu-start" href="level1.html">
+        <span class="menu-start-icon">&#10022;</span>
+        <span>
+          <small>BEGIN JOURNEY</small>
+          <strong>Start Adventure</strong>
+        </span>
+        <span class="menu-start-arrow">→</span>
+      </a>
+
+      <nav class="level-grid" aria-label="Choose level">
+        <a class="level-menu-card" href="level1.html">
+          <span class="level-number">01</span>
+          <span class="level-menu-text">
+            <strong>The First Reflection</strong>
+            <small>ELEMENTAL PRISM</small>
+          </span>
+          <span class="level-status">PLAY</span>
+        </a>
+        <a class="level-menu-card" href="level2.html">
+          <span class="level-number">02</span>
+          <span class="level-menu-text">
+            <strong>Silent Sentinels</strong>
+            <small>SOUND &amp; STEALTH</small>
+          </span>
+          <span class="level-status">PLAY</span>
+        </a>
+        <a class="level-menu-card" href="level3.html">
+          <span class="level-number">03</span>
+          <span class="level-menu-text">
+            <strong>Broken Symmetry</strong>
+            <small>DYNAMIC AXES</small>
+          </span>
+          <span class="level-status">PLAY</span>
+        </a>
+        <a class="level-menu-card" href="level4.html">
+          <span class="level-number">04</span>
+          <span class="level-menu-text">
+            <strong>Chromatic Labyrinth</strong>
+            <small>SPECTRAL NETWORK</small>
+          </span>
+          <span class="level-status">PLAY</span>
+        </a>
+        <a class="level-menu-card level-menu-core" href="level5.html">
+          <span class="level-number">05</span>
+          <span class="level-menu-text">
+            <strong>The Kaleido Core</strong>
+            <small>FINAL SEQUENCE</small>
+          </span>
+          <span class="level-status">PLAY</span>
+        </a>
+      </nav>
+    </section>
+  </main>
 </body>
 </html>
