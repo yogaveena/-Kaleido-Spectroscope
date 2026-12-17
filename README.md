@@ -52,3 +52,18 @@ Select| Enter
 Pause| P
 
 Controls may vary depending on the game implementation.****
+✨ About the Project
+
+Kaleido Spectroscope is a creative 2D game development project built using web technologies.
+
+The project focuses on:
+
+- Creative level design
+- Interactive gameplay
+- User-friendly navigation
+- Progressive difficulty
+- Continuous improvements
+
+📌 Project Status
+
+Currently under development. More exciting updates are planned!
