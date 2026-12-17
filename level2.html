@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1044: Kaleido Spectroscope – The Silent Sentinels (Level 2)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container" class="level2-container">
+    <canvas id="gameCanvas" width="1100" height="760"></canvas>
+
+    <!-- Top HUD -->
+    <header id="hud">
+      <div class="hud-left">
+        <div class="level-badge">LEVEL 2</div>
+        <div class="title-group">
+          <h1>G1044: Kaleido Spectroscope</h1>
+          <p class="subtitle">The Silent Sentinels</p>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div class="objective-box">
+          <span class="label">OBJECTIVE</span>
+          <span id="objectiveText" class="value">Match 3 elemental locks without waking sentries</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="sentry-meters">
+          <div class="meter-item">
+            <span class="label">SENTRY 1</span>
+            <div class="meter-bar"><div id="sentry1Bar" class="meter-fill"></div></div>
+          </div>
+          <div class="meter-item">
+            <span class="label">SENTRY 2</span>
+            <div class="meter-bar"><div id="sentry2Bar" class="meter-fill"></div></div>
+          </div>
+        </div>
+        <div class="locks-counter">
+          <span class="label">LOCKS</span>
+          <span id="locksCount" class="value">0 / 3</span>
+        </div>
+        <button id="restartBtn" class="btn-restart" title="Restart Level (R)">
+          &#x21BB; Restart
+        </button>
+      </div>
+    </header>
+
+    <!-- Tutorial / Controls Bar -->
+    <div id="tutorialBar">
+      <div class="tut-step"><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</div>
+      <div class="tut-step"><kbd>Mouse</kbd> Aim</div>
+      <div class="tut-step"><kbd>SPACE</kbd> Disperse (Emits Sound!)</div>
+      <div class="tut-step"><kbd>Drag</kbd> Move Shards</div>
+      <div class="tut-step"><kbd>Click</kbd> / <kbd>Scroll</kbd> Rotate Shards</div>
+    </div>
+
+    <!-- Win Screen Overlay -->
+    <div id="winOverlay" class="hidden">
+      <div class="win-card">
+        <div class="win-emblem">&#10022;</div>
+        <h2>The Silent Sentinels Cleared!</h2>
+        <p>All three elemental locks resonated in silence, unlocking the rose-window exit.</p>
+        <div class="win-stats">
+          <div class="stat">
+            <span class="stat-label">Level</span>
+            <span class="stat-value">2</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Locks Activated</span>
+            <span class="stat-value">3 / 3</span>
+          </div>
+        </div>
+        <button id="playAgainBtn" class="btn-primary">Play Again (R)</button>
+      </div>
+    </div>
+
+    <!-- Lose Screen Overlay -->
+    <div id="loseOverlay" class="hidden">
+      <div class="win-card lose-card">
+        <div class="win-emblem lose-emblem">&#9888;</div>
+        <h2>Sentry Awakened!</h2>
+        <p>Your spectroscope's sound pulses alerted a patrolling sentinel. Time your activations when sentries are far away.</p>
+        <button id="retryBtn" class="btn-primary btn-lose">Try Again (R)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="level2.js"></script>
+</body>
+</html>
