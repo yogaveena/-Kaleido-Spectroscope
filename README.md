@@ -89,3 +89,16 @@ A new stage that expands the adventure with additional challenges.
 Upcoming Levels
 
 More levels will be introduced as development continues, bringing new experiences and objectives.
+⚙️ Technical Overview
+
+Kaleido Spectroscope is developed as a browser-based game.
+
+Core Components
+
+- HTML: Structures the game interface.
+- CSS: Handles layouts, colours, and visual effects.
+- JavaScript: Controls gameplay and interactions.
+
+Development Approach
+
+The project is developed incrementally, with each update improving the overall gaming experience.
