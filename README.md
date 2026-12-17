@@ -102,3 +102,14 @@ Core Components
 Development Approach
 
 The project is developed incrementally, with each update improving the overall gaming experience.
+🧪 Testing Notes
+
+The game should be tested regularly to ensure a smooth experience.
+
+- Check that the game loads correctly.
+- Verify level navigation.
+- Test player controls.
+- Check screen responsiveness.
+- Verify that level progression works correctly.
+
+Testing helps maintain a reliable and enjoyable game.
