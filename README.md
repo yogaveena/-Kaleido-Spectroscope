@@ -29,3 +29,15 @@ A colorful and exciting 2D adventure game featuring multiple levels, unique chal
 Created as a personal game development project.
 
 Project: Kaleido Spectroscope
+🗺️ Development Roadmap
+
+- [x] Create the main game structure
+- [x] Develop Level 1
+- [x] Create Level 2
+- [ ] Add more exciting levels
+- [ ] Improve gameplay and animations
+- [ ] Complete final testing
+
+🚀 Future Improvements
+
+More challenges, improved visuals, smoother transitions, and exciting gameplay experiences.
