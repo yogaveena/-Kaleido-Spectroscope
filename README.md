@@ -169,3 +169,18 @@ This project helps develop practical skills in:
 - Git and GitHub version control
 
 Building this game is a continuous learning experience.
+🔊 Sound & Audio
+
+Audio can make the gaming experience more immersive and engaging.
+
+Planned Audio Features
+
+- Background music
+- Gameplay sound effects
+- Level transition sounds
+- Button interaction sounds
+- Sound effects for important game events
+
+Audio Experience
+
+The sound design aims to complement the visuals and create an enjoyable atmosphere throughout the adventure.
