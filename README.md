@@ -157,3 +157,15 @@ The game is designed with a focus on:
 - Easy-to-understand gameplay
 
 The aim is to make the adventure enjoyable and accessible.
+📚 Learning Outcomes
+
+This project helps develop practical skills in:
+
+- HTML page development
+- CSS styling and layouts
+- JavaScript programming
+- Game logic implementation
+- Debugging and testing
+- Git and GitHub version control
+
+Building this game is a continuous learning experience.
