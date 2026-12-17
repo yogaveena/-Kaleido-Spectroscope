@@ -41,3 +41,14 @@ Project: Kaleido Spectroscope
 🚀 Future Improvements
 
 More challenges, improved visuals, smoother transitions, and exciting gameplay experiences.
+🎯 Game Controls
+
+Action| Control
+Move Left| Left Arrow
+Move Right| Right Arrow
+Move Up| Up Arrow
+Move Down| Down Arrow
+Select| Enter
+Pause| P
+
+Controls may vary depending on the game implementation.****
