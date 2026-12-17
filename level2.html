@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <script>sessionStorage.setItem("kaleidoCurrentLevel", "2");</script>
   <div id="game-container" class="level2-container">
     <canvas id="gameCanvas" width="1100" height="760"></canvas>
 
@@ -74,6 +75,9 @@
           </div>
         </div>
         <button id="playAgainBtn" class="btn-primary">Play Again (R)</button>
+        <button class="btn-primary" onclick="window.location.href='level3.html'">
+          Continue to Level 3
+        </button>
       </div>
     </div>
 

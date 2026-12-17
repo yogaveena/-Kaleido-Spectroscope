@@ -43,48 +43,76 @@
       </a>
 
       <nav class="level-grid" aria-label="Choose level">
-        <a class="level-menu-card" href="level1.html">
+        <a class="level-menu-card level-ruby is-current" data-level="1" href="level1.html">
           <span class="level-number">01</span>
           <span class="level-menu-text">
             <strong>The First Reflection</strong>
-            <small>ELEMENTAL PRISM</small>
+            <small>Align elemental prisms</small>
           </span>
-          <span class="level-status">PLAY</span>
+          <span class="level-status">CURRENT</span>
         </a>
-        <a class="level-menu-card" href="level2.html">
+        <a class="level-menu-card level-gold" data-level="2" href="level2.html">
           <span class="level-number">02</span>
           <span class="level-menu-text">
             <strong>Silent Sentinels</strong>
-            <small>SOUND &amp; STEALTH</small>
+            <small>Navigate with sound stealth</small>
           </span>
           <span class="level-status">PLAY</span>
         </a>
-        <a class="level-menu-card" href="level3.html">
+        <a class="level-menu-card level-sapphire" data-level="3" href="level3.html">
           <span class="level-number">03</span>
           <span class="level-menu-text">
             <strong>Broken Symmetry</strong>
-            <small>DYNAMIC AXES</small>
+            <small>Adapt to shifting axes</small>
           </span>
           <span class="level-status">PLAY</span>
         </a>
-        <a class="level-menu-card" href="level4.html">
+        <a class="level-menu-card level-violet" data-level="4" href="level4.html">
           <span class="level-number">04</span>
           <span class="level-menu-text">
             <strong>Chromatic Labyrinth</strong>
-            <small>SPECTRAL NETWORK</small>
+            <small>Route the spectral network</small>
           </span>
           <span class="level-status">PLAY</span>
         </a>
-        <a class="level-menu-card level-menu-core" href="level5.html">
+        <a class="level-menu-card level-menu-core level-emerald" data-level="5" href="level5.html">
           <span class="level-number">05</span>
           <span class="level-menu-text">
             <strong>The Kaleido Core</strong>
-            <small>FINAL SEQUENCE</small>
+            <small>Restore the six-lock core</small>
           </span>
           <span class="level-status">PLAY</span>
         </a>
       </nav>
     </section>
   </main>
+  <script>
+    (() => {
+      const cards = Array.from(document.querySelectorAll(".level-menu-card"));
+      const savedLevel = sessionStorage.getItem("kaleidoCurrentLevel") || "1";
+
+      function highlight(level) {
+        cards.forEach((card) => {
+          const isCurrent = card.dataset.level === level;
+          card.classList.toggle("is-current", isCurrent);
+          const status = card.querySelector(".level-status");
+          if (status) status.textContent = isCurrent ? "CURRENT" : "PLAY";
+        });
+      }
+
+      highlight(savedLevel);
+
+      cards.forEach((card) => {
+        card.addEventListener("pointerdown", () => card.classList.add("is-pressed"));
+        card.addEventListener("pointerup", () => card.classList.remove("is-pressed"));
+        card.addEventListener("pointerleave", () => card.classList.remove("is-pressed"));
+        card.addEventListener("click", () => {
+          sessionStorage.setItem("kaleidoCurrentLevel", card.dataset.level);
+          highlight(card.dataset.level);
+          card.classList.add("is-pressed");
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

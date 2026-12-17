@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1044: Kaleido Spectroscope – The First Reflection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <script>sessionStorage.setItem("kaleidoCurrentLevel", "1");</script>
+  <div id="game-container">
+    <canvas id="gameCanvas" width="1000" height="700"></canvas>
+
+    <header id="hud">
+      <div class="hud-left">
+        <div class="level-badge">LEVEL 1</div>
+        <div class="title-group">
+          <h1>G1044: Kaleido Spectroscope</h1>
+          <p class="subtitle">The First Reflection</p>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div class="objective-box">
+          <span class="label">OBJECTIVE</span>
+          <span id="objectiveText" class="value">Disperse light &amp; match both elemental locks</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="locks-counter">
+          <span class="label">ELEMENTAL LOCKS</span>
+          <span id="locksCount" class="value">0 / 2</span>
+        </div>
+        <button id="restartBtn" class="btn-restart" title="Restart Level (R)">
+          &#x21BB; Restart
+        </button>
+      </div>
+    </header>
+
+    <div id="tutorialBar">
+      <div class="tut-step" id="tut-move"><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</div>
+      <div class="tut-step" id="tut-aim"><kbd>Mouse</kbd> Aim Spectroscope</div>
+      <div class="tut-step" id="tut-disperse"><kbd>SPACE</kbd> Disperse Light</div>
+      <div class="tut-step" id="tut-shard"><kbd>Click</kbd> / <kbd>Scroll</kbd> Rotate Shards</div>
+      <div class="tut-step" id="tut-lock">Match Beams to Locks</div>
+    </div>
+
+    <div id="winOverlay" class="hidden">
+      <div class="win-card">
+        <div class="win-emblem">&#10022;</div>
+        <h2>The First Reflection Complete!</h2>
+        <p>Both elemental locks resonated with the dispersed spectrum, unlocking the rose-window seal.</p>
+        <div class="win-stats">
+          <div class="stat">
+            <span class="stat-label">Level</span>
+            <span class="stat-value">1</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Locks Activated</span>
+            <span class="stat-value">2 / 2</span>
+          </div>
+        </div>
+        <button id="playAgainBtn" class="btn-primary">Play Again (R)</button>
+        <button class="btn-primary" onclick="window.location.href='level2.html'">
+          Continue to Level 2
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
