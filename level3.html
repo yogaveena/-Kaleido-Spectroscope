@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1044: Kaleido Spectroscope - The Broken Symmetry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container" class="level3-container">
+    <canvas id="gameCanvas" width="1100" height="760"></canvas>
+
+    <header id="hud">
+      <div class="hud-left">
+        <div class="level-badge">LEVEL 3</div>
+        <div class="title-group">
+          <h1>G1044: Kaleido Spectroscope</h1>
+          <p class="subtitle">The Broken Symmetry</p>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div class="objective-box">
+          <span class="label">OBJECTIVE</span>
+          <span id="objectiveText" class="value">Stabilize the rose window and activate 4 locks</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="level3-hud">
+          <div class="stability-box">
+            <span class="label">STABILITY</span>
+            <div class="stability-bar"><div id="stabilityBar"></div></div>
+          </div>
+          <div class="timer-box">
+            <span class="label">TIME</span>
+            <span id="timerText" class="value">01:30</span>
+          </div>
+          <div class="sentry-meters">
+            <div class="meter-item"><span class="label">SENTRY 1</span><div class="meter-bar"><div id="sentry1Bar" class="meter-fill"></div></div></div>
+            <div class="meter-item"><span class="label">SENTRY 2</span><div class="meter-bar"><div id="sentry2Bar" class="meter-fill"></div></div></div>
+          </div>
+          <div class="locks-counter">
+            <span class="label">LOCKS</span>
+            <span id="locksCount" class="value">0 / 4</span>
+          </div>
+          <button id="restartBtn" class="btn-restart" title="Restart Level (R)">&#x21BB; Restart</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="tutorialBar">
+      <div class="tut-step"><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</div>
+      <div class="tut-step"><kbd>Mouse</kbd> Aim</div>
+      <div class="tut-step"><kbd>SPACE</kbd> Disperse (Sound!)</div>
+      <div class="tut-step"><kbd>Drag</kbd> / <kbd>Wheel</kbd> Reposition &amp; Rotate</div>
+      <div class="tut-step"><kbd>R</kbd> Instant Restart</div>
+    </div>
+
+    <div id="winOverlay" class="hidden">
+      <div class="win-card">
+        <div class="win-emblem">&#10022;</div>
+        <h2>Broken Symmetry Restored!</h2>
+        <p>All four elemental locks resonate through the shifting rose window.</p>
+        <div class="win-stats">
+          <div class="stat"><span class="stat-label">Level</span><span class="stat-value">3</span></div>
+          <div class="stat"><span class="stat-label">Locks Activated</span><span class="stat-value">4 / 4</span></div>
+        </div>
+        <button id="playAgainBtn" class="btn-primary">Play Again (R)</button>
+      </div>
+    </div>
+
+    <div id="loseOverlay" class="hidden">
+      <div class="win-card lose-card">
+        <div class="win-emblem lose-emblem">&#9888;</div>
+        <h2 id="loseTitle">Symmetry Collapsed</h2>
+        <p id="loseText">The rose window fell out of resonance.</p>
+        <button id="retryBtn" class="btn-primary btn-lose">Try Again (R)</button>
+      </div>
+    </div>
+  </div>
+  <script src="level3.js"></script>
+</body>
+</html>
