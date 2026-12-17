@@ -76,3 +76,16 @@ Currently under development. More exciting updates are planned!
 - Progress through the adventure.
 
 The main goal is to complete the journey while enjoying every level!
+🌟 Level Progression
+
+Level 1
+
+The beginning of the adventure, introducing the core gameplay.
+
+Level 2
+
+A new stage that expands the adventure with additional challenges.
+
+Upcoming Levels
+
+More levels will be introduced as development continues, bringing new experiences and objectives.
