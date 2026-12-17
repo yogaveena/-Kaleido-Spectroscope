@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1044: Kaleido Spectroscope - The Kaleido Core</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container" class="level5-container">
+    <canvas id="gameCanvas" width="1100" height="760"></canvas>
+
+    <header id="hud">
+      <div class="hud-left">
+        <div class="level-badge">LEVEL 5</div>
+        <div class="title-group">
+          <h1>G1044: Kaleido Spectroscope</h1>
+          <p class="subtitle">The Kaleido Core</p>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div class="objective-box">
+          <span class="label">CORE SEQUENCE</span>
+          <span id="objectiveText" class="value">Ruby → Gold → Sapphire → Violet → Emerald → White</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="level5-hud">
+          <div class="level5-locks">
+            <span class="label">LOCKS</span>
+            <div id="lockIndicators" class="level5-lock-indicators"></div>
+          </div>
+          <div class="level5-stability">
+            <span class="label">CORE STABILITY</span>
+            <div class="level5-stability-bar"><div id="stabilityBar5"></div></div>
+          </div>
+          <div class="level5-time">
+            <span class="label">TIME</span>
+            <span id="timerText" class="value">02:30</span>
+          </div>
+          <div class="sentry-meters">
+            <div class="meter-item"><span class="label">SENTRY 1</span><div class="meter-bar"><div id="sentry1Bar" class="meter-fill"></div></div></div>
+            <div class="meter-item"><span class="label">SENTRY 2</span><div class="meter-bar"><div id="sentry2Bar" class="meter-fill"></div></div></div>
+            <div class="meter-item"><span class="label">SENTRY 3</span><div class="meter-bar"><div id="sentry3Bar" class="meter-fill"></div></div></div>
+          </div>
+          <button id="restartBtn" class="btn-restart" title="Restart Level (R)">&#x21BB; Restart</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="tutorialBar">
+      <div class="tut-step"><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</div>
+      <div class="tut-step"><kbd>Mouse</kbd> Aim</div>
+      <div class="tut-step"><kbd>SPACE</kbd> Disperse (Sound!)</div>
+      <div class="tut-step"><kbd>Drag</kbd> Moving Shards</div>
+      <div class="tut-step"><kbd>Click / Wheel</kbd> Rotate Routing Parts</div>
+      <div class="tut-step"><kbd>R</kbd> Restart</div>
+    </div>
+
+    <div id="winOverlay" class="hidden">
+      <div class="win-card">
+        <div class="win-emblem">&#10022;</div>
+        <h2>KALEIDO CORE RESTORED</h2>
+        <p>The six spectral lines are unified. The central mechanism is stable.</p>
+        <div class="final-level-list">
+          <span>1 COMPLETE</span>
+          <span>2 COMPLETE</span>
+          <span>3 COMPLETE</span>
+          <span>4 COMPLETE</span>
+          <span>5 COMPLETE</span>
+        </div>
+        <button id="playAgainBtn" class="btn-primary">Play Again (R)</button>
+        <button class="btn-primary" onclick="window.location.href='index.html'">Return to Level 1</button>
+      </div>
+    </div>
+
+    <div id="loseOverlay" class="hidden">
+      <div class="win-card lose-card">
+        <div class="win-emblem lose-emblem">&#9888;</div>
+        <h2 id="loseTitle">Core Collapse</h2>
+        <p id="loseText">The Kaleido Core lost stability.</p>
+        <button id="retryBtn" class="btn-primary btn-lose">Try Again (R)</button>
+      </div>
+    </div>
+  </div>
+  <script src="level5.js"></script>
+</body>
+</html>
