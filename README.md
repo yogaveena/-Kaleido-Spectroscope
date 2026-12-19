@@ -184,3 +184,12 @@ Planned Audio Features
 Audio Experience
 
 The sound design aims to complement the visuals and create an enjoyable atmosphere throughout the adventure.
+
+User Interface Design
+
+The interface is designed to make the game easy to navigate.
+
+- Provides a structured menu layout.
+- Uses clear visual elements.
+- Maintains consistency across game screens.
+- Supports simple player navigation.
