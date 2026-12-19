@@ -193,3 +193,12 @@ The interface is designed to make the game easy to navigate.
 - Uses clear visual elements.
 - Maintains consistency across game screens.
 - Supports simple player navigation.
+
+Puzzle Design
+
+Puzzle design plays an important role in the game experience.
+
+- Introduces challenges through different levels.
+- Encourages logical thinking.
+- Builds on previously learned concepts.
+- Focuses on exploration and problem-solving.
