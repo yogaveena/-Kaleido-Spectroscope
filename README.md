@@ -202,3 +202,12 @@ Puzzle design plays an important role in the game experience.
 - Encourages logical thinking.
 - Builds on previously learned concepts.
 - Focuses on exploration and problem-solving.
+
+Colour and Light Concepts
+
+Kaleido Spectroscope explores visual ideas inspired by colour and light.
+
+- Uses prism-inspired visual themes.
+- Connects colour patterns with gameplay.
+- Encourages observation of visual changes.
+- Creates an immersive scientific atmosphere.
